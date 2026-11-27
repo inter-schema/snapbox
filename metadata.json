@@ -1,0 +1,6 @@
+{
+  "name": "SnapBox",
+  "description": "중·고등학생을 위한 원터치 카메라 → Dropbox 자동 전송 및 ChatGPT 학습 파일 연결 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
